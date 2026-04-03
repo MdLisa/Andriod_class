@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.studentmanager">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="学生选课系统"
+        android:theme="@style/Theme.StudentManager">
+
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".StudentListActivity" android:label="学生管理" />
+        <activity android:name=".AddStudentActivity" android:label="编辑学生" />
+        <activity android:name=".CourseListActivity" android:label="课程管理" />
+        <activity android:name=".AddCourseActivity" android:label="录入课程" />
+        <activity android:name=".EnrollActivity" android:label="选课录入" />
+        <activity android:name=".StudentScoreActivity" android:label="成绩查询" />
+
+    </application>
+
+</manifest>
